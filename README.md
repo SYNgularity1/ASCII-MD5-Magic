@@ -1,2 +1,33 @@
 # ASCII-MD5-Magic
 Hash collision examples, research, interesting finds.
+
+71-Byte ASCII MD5 Collision
+
+Two different 71-byte printable ASCII strings, one bit apart, with the same MD5 hash.
+
+Why this is interesting
+
+The previously documented alphanumeric MD5 collision is 72 bytes long. This example reduces that to 71 bytes by allowing printable ASCII punctuation.
+
+Both strings are human-readable ASCII. There are no binary characters, null bytes, control characters, or encoding tricks.
+
+The only difference between the two strings is an A and an E. That’s a single flipped bit (0x41 vs. 0x45).
+
+Properties
+
+* 71 bytes per string
+* Printable ASCII only
+* One byte difference
+* One bit difference
+* Identical 128-bit MD5 digest
+* Standard, unmodified MD5
+
+What this demonstrates
+
+A complete MD5 collision can occur between two printable ASCII strings only 71 bytes long, with the smallest possible difference between two distinct messages.
+
+Verification
+
+Hash the supplied plaintexts as raw ASCII without adding a newline or trailing whitespace.
+
+Both should produce the same MD5 digest.
