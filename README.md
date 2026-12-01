@@ -9,7 +9,7 @@ Two different 71-byte printable ASCII strings, one bit apart, with the same MD5 
 
 Why this is interesting
 
-The previously documented alphanumeric MD5 collision is 72 bytes long. This example reduces that to 71 bytes by allowing printable ASCII punctuation.
+Marc Stevens’ (https://github.com/cr-marcstevens/hashclash) previously documented alphanumeric MD5 collision is 72 bytes long. This example reduces that to 71 bytes by allowing printable ASCII punctuation.
 
 Both strings are human-readable ASCII. There are no binary characters, null bytes, control characters, or encoding tricks.
 
