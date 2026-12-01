@@ -1,7 +1,7 @@
 # ASCII-MD5-Magic
 Hash collision examples, research, interesting finds.
 
-The 71-byte example is the shortest in this collection. There are 66 examples up to 125 bytes in length in this release.
+The 71-byte examples are the shortest in this collection. There are 67 examples up to 125 bytes in length in this release.
 
 71-Byte ASCII MD5 Collision
 
@@ -9,7 +9,7 @@ Two different 71-byte printable ASCII strings, one bit apart, with the same MD5 
 
 Why this is interesting
 
-Marc Stevens’ (https://github.com/cr-marcstevens/hashclash) previously documented alphanumeric MD5 collision is 72 bytes long. This example reduces that to 71 bytes by allowing printable ASCII punctuation.
+Marc Stevens’ (https://github.com/cr-marcstevens/hashclash) previously documented alphanumeric MD5 collision is 72 bytes long. These examples reduce that to 71 bytes by allowing printable ASCII punctuation.
 
 Both strings are human-readable ASCII. There are no binary characters, null bytes, control characters, or encoding tricks.
 
