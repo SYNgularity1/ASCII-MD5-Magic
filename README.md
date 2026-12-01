@@ -1,6 +1,8 @@
 # ASCII-MD5-Magic
 Hash collision examples, research, interesting finds.
 
+The 71-byte example is the shortest in this collection.
+
 71-Byte ASCII MD5 Collision
 
 Two different 71-byte printable ASCII strings, one bit apart, with the same MD5 hash.
