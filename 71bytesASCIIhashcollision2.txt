@@ -1,0 +1,13 @@
+71-byte printable ASCII MD5 collision
+
+Plaintext A:
+TEXTCOLLBYfGiJUETHQ4hAcKSMd5zYpgqf1YRDhkmxHkhPWptrkoyz28wnI9V0aHw|'cQs0
+
+Plaintext B:
+TEXTCOLLBYfGiJUETHQ4hEcKSMd5zYpgqf1YRDhkmxHkhPWptrkoyz28wnI9V0aHw|'cQs0
+
+MD5 (both): 17b256443863a7a710ae87d6ec0b66c5
+
+Length: 71 bytes per plaintext. 
+
+Difference: one bit in one byte, A (0x41) versus E (0x45), at zero-based offset 21. 
