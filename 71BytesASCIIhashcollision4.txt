@@ -1,0 +1,14 @@
+71-byte printable ASCII MD5 collision
+
+Plaintext A:
+"Q(3@U2WxwNlRepk.9-0"#o}N\WN(N_A;9f/ i!-{:&7?;^B_$|-qp$xv@*Jw&@*o[uJ,w[
+
+Plaintext B:
+"Q(3@U2WxwNlRepk.9-0"'o}N\WN(N_A;9f/ i!-{:&7?;^B_$|-qp$xv@*Jw&@*o[uJ,w[
+
+MD5 (both): 5fdbd4002f3df9f6d3ba56491bf2c7ec
+
+Length: 71 bytes per plaintext.
+
+Difference: one bit in one byte, # (0x23) versus ' (0x27), at zero-based offset 21.
+XOR difference: 0x04 (bit 2).
