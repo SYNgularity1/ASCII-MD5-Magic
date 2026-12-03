@@ -83,7 +83,9 @@ Each row represents a separate complete MD5 collision pair\.
 
 ## Why This Is Interesting
 
-Marc Stevens’ previously documented alphanumeric MD5 collision consists of two 72\-byte strings\.
+Marc Stevens’ previously documented alphanumeric MD5 collision consists of two 72\-byte strings\. 
+
+https://github.com/cr-marcstevens/hashclash
 
 The examples in this repository reduce that length to 70 and 71 bytes by allowing the broader printable ASCII character set, including punctuation and spaces\.
 
