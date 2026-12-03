@@ -5,7 +5,7 @@ The 71-byte examples are the shortest in this collection. There are 68 examples 
 
 71-Byte ASCII MD5 Collision
 
-Three different 71-byte printable ASCII strings, one bit apart, with the same MD5 hash.
+Three different 71-byte printable ASCII strings, one and 5 bits apart, with the same MD5 hash.
 
 Why this is interesting
 
