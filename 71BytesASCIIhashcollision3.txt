@@ -1,0 +1,13 @@
+71-byte printable ASCII MD5 collision
+
+Plaintext A:
+"aWhXJ<f}is%/M#qvS";p>()#tt(<)Oni)co?|_Pa)-{atRkzm]=z)!Xrwb0R/0v|MdRSQW
+
+Plaintext B:
+"aWhXJ<f}is%/M#qvS";pB()#tt(<)Oni)co?|_Pa)-{atRkzm]=z)!Xrwb0R/0v|MdRSQW
+
+MD5 (both): f815da72ade34efc38929bb0a94cc505
+
+Length: 71 bytes per plaintext.
+
+Difference: five bits in one byte, > (0x3e) versus B (0x42), at zero-based offset 21.
