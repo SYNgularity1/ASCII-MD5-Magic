@@ -1,0 +1,13 @@
+70-byte printable ASCII MD5 collision
+
+Plaintext A (exact 70 ASCII bytes; trailing ASCII 0x20 before newline):
+<1%|;.#1/(L'_>J%"^i%wSF.WN^hy9@z;yb|I3UJ=G>ZfD=:_!#/c),FsucXr.7VKBThF 
+
+Plaintext B (exact 70 ASCII bytes; trailing ASCII 0x20 before newline):
+<1%|;.#1/(L'_>J%"^i%wWF.WN^hy9@z;yb|I3UJ=G>ZfD=:_!#/c),FsucXr.7VKBThF 
+
+MD5 (both): 7fd5d0ffb7c4d427b8187917c29cc616
+
+Length: 70 bytes each (no newline hashed).
+Difference: S (0x53) versus W (0x57), bit 2, zero-based byte offset 21.
+Both plaintexts end in a literal ASCII space (0x20).
